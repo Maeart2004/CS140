@@ -3,9 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Discover Scotland - Plan a Visit</title>
+    <link rel="stylesheet" href="project.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="header-brand">
+            <figure class="flag-box">
+                <img src="Flag.jpg" alt="Flag of Scotland" class="side-photo">
+                <figcaption class="image-credit">Image: Flag of Scotland via Public Domain</figcaption>
+            </figure>
+            <div>
+                <h1>Discover Scotland</h1>
+                <p class="subtitle">History, Highlands, Heritage, and Living Traditions</p>
+            </div>
+        </div>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="culture.html">Culture</a>
+            <a href="celebrations.html">Famous Celebrations</a>
+            <a href="highlands.html">Highlands &amp; Isles</a>
+            <a href="cities.html">Iconic Cities</a>
+            <a href="castles.html">Historic Castles</a>
+            <a href="plan-visit.html" class="current">Plan a Visit</a>
+        </nav>
+    </header>
+    <div class="page-wrapper">
+        <main class="main-content">
+        <section class="content-panel">
+            <h2>Plan Your Scottish Adventure</h2>
+            <p>Fill out the trip planner below to generate a personalized Scotland travel summary based on your preferred season, region, and trip length.</p>
+            <form id="tripForm" class="visit-form">
+                <div class="form-group">
+                    <label for="travelerName">Full Name:</label>
+                    <input type="text" id="travelerName" name="travelerName" required placeholder="e.g., John Smith">
+                </div>
+                <div class="form-group">
+                    <label for="travelerEmail">Email Address:</label>
+                    <input type="email" id="travelerEmail" name="travelerEmail" required placeholder="johnsmith@gmail.com">
+                </div>
+                <div class="form-group">
+                    <label for="region">Primary Region of Interest:</label>
+                    <select id="region" name="region" required>
+                        <option value="">-- Choose a Region --</option>
+                        <option value="Edinburgh &amp; The Lothians">Edinburgh &amp; The Lothians</option>
+                        <option value="Glasgow &amp; Clyde Valley">Glasgow &amp; Clyde Valley</option>
+                        <option value="The Scottish Highlands">The Scottish Highlands</option>
+                        <option value="Isle of Skye &amp; Hebrides">Isle of Skye &amp; Hebrides</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="days">Trip Duration (Days):</label>
+                    <input type="number" id="days" name="days" min="1" max="30" value="7" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Special Interests (Castles, Hiking, Festivals):</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Tell us what you want to see..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Generate Itinerary Summary</button>
+            </form>
+            <div id="itineraryOutput" class="form-result" aria-live="polite" hidden></div>
+        </section>
+        </main>
+        <aside class="sidebar" aria-label="Travel Tips">
+            <h2>Travel Tips</h2>
+            <figure>
+                <img src="jacobite.jpg" alt="The Jacobite crossing Glenfinnan Viaduct">
+                <figcaption class="img-credit">Photo by Daniel Kraft</figcaption>
+            </figure>
+            <ul>
+                <li><strong>Currency:</strong> British Pound Sterling (GBP)</li>
+                <li><strong>Driving:</strong> Drive on the left side of the road</li>
+                <li><strong>Weather:</strong> Pack layers and waterproof rain gear year-round</li>
+            </ul>
+            <p class="sidebar-source">
+                Source: <a href="https://www.nordicvisitor.com/scotland/travel-guide/information/" target="_blank" rel="noopener noreferrer">Nordic Visitor</a></p>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 Arthemae Legaspi</p>
+    </footer>
+    <script>
+        document.getElementById("tripForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("travelerName").value.trim();
+            const email = document.getElementById("travelerEmail").value.trim();
+            const region = document.getElementById("region").value;
+            const days = document.getElementById("days").value;
+            const notes = document.getElementById("notes").value.trim();
+
+            const output = document.getElementById("itineraryOutput");
+            output.hidden = false;
+            output.innerHTML =
+                "<h3>Custom Itinerary Summary for " + escapeHtml(name) + "</h3>" +
+                "<p><strong>Destination Focus:</strong> " + escapeHtml(region) + " (" + escapeHtml(days) + " days)</p>" +
+                "<p><strong>Confirmation Sent To:</strong> " + escapeHtml(email) + "</p>" +
+                (notes ? "<p><strong>Included Interests:</strong> " + escapeHtml(notes) + "</p>" : "");
+        });
+
+        function escapeHtml(text) {
+            const div = document.createElement("div");
+            div.textContent = text;
+            return div.innerHTML;
+        }
+    </script>
 </body>
 </html>

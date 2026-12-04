@@ -3,9 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Discover Scotland - Iconic Cities</title>
+    <link rel="stylesheet" href="project.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="header-brand">
+            <figure class="flag-box">
+                <img src="Flag.jpg" alt="Flag of Scotland" class="side-photo">
+                <figcaption class="image-credit">Image: Flag of Scotland via Public Domain</figcaption>
+            </figure>
+            <div>
+                <h1>Discover Scotland</h1>
+                <p class="subtitle">History, Highlands, Heritage, and Living Traditions</p>
+            </div>
+        </div>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="culture.html">Culture</a>
+            <a href="celebrations.html">Famous Celebrations</a>
+            <a href="highlands.html">Highlands &amp; Isles</a>
+            <a href="cities.html" class="current">Iconic Cities</a>
+            <a href="castles.html">Historic Castles</a>
+            <a href="plan-visit.html">Plan a Visit</a>
+        </nav>
+    </header>
+    <div class="page-wrapper">
+        <main class="main-content">
+            <section class="content-panel">
+                <h2>Scotland's Major Urban Centers</h2>
+                <p>While Scotland is celebrated for its wild countryside, most of its population lives in vibrant cities that blend medieval architecture with modern innovation. The table below compares four of Scotland's most visited cities by region, approximate population, and primary claim to fame, using official census and civic data from <a href="https://www.scotlandscensus.gov.uk/" target="_blank" rel="noopener noreferrer">Scotland's Census</a>.</p>
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Comparison of Major Scottish Cities</caption>
+                        <thead>
+                            <tr>
+                                <th>City</th>
+                                <th>Region</th>
+                                <th>Approx. Population</th>
+                                <th>Notable Feature</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Edinburgh</td>
+                                <td>Lothian (East Coast)</td>
+                                <td>512,700</td>
+                                <td>Capital city; medieval Old Town and Georgian New Town</td>
+                            </tr>
+                            <tr>
+                                <td>Glasgow</td>
+                                <td>Clyde Valley (West)</td>
+                                <td>620,700</td>
+                                <td>Largest city; Victorian architecture, museums, and live music</td>
+                            </tr>
+                            <tr>
+                                <td>Aberdeen</td>
+                                <td>Northeast Coast</td>
+                                <td>224,000</td>
+                                <td>Known as the "Granite City" for its sparkling grey stone buildings</td>
+                            </tr>
+                            <tr>
+                                <td>Inverness</td>
+                                <td>Scottish Highlands</td>
+                                <td>63,700</td>
+                                <td>Cultural capital of the Highlands near Loch Ness</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="highlights-grid" aria-label="Featured Cities">
+                <article class="card">
+                    <figure>
+                        <img src="city.jpg" alt="View of Edinburgh Old Town skyline and spires">
+                        <figcaption class="img-credit">Photo by David Dixon</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Edinburgh</h3>
+                        <p>Famous for the Royal Mile, Holyrood Palace, and panoramic views from Arthur's Seat.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="museum.jpg" alt="Kelvingrove Art Gallery and Museum in Glasgow">
+                        <figcaption class="img-credit">Photo by Radu Micu</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Glasgow</h3>
+                        <p>A UNESCO City of Music celebrated for world-class free museums and friendly locals.</p>
+                    </div>
+                </article>
+            </section>
+        </main>
+        <aside class="sidebar" aria-label="City Travel Tips">
+            <h2>Getting Between Cities</h2>
+            <figure>
+                <img src="train.jpg" alt="Train platform inside Edinburgh Waverley Station">
+                <figcaption class="img-credit">Photo by Colin Smith</figcaption>
+            </figure>
+            <ul>
+                <li><strong>Edinburgh to Glasgow:</strong> ~50 minutes by direct train</li>
+                <li><strong>Edinburgh to Aberdeen:</strong> ~2.5 hours by coastal rail</li>
+                <li><strong>Edinburgh to Inverness:</strong> ~3.5 hours through Cairngorms National Park</li>
+            </ul>
+            <p class="sidebar-source">Source: <a href="https://www.scotrail.co.uk/" target="_blank" rel="noopener noreferrer">ScotRail</a></p>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 Arthemae Legaspi</p>
+    </footer>
 </body>
 </html>

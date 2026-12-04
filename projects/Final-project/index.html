@@ -3,27 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discover Scotland</title>
+    <title>Discover Scotland - Home</title>
     <link rel="stylesheet" href="project.css">
 </head>
 <body>
-    <header>
-        <h1>Discover Scotland</h1>
-        <img src="flag.jpg" alt="Scotlandflag" class="side-photo">
-        <nav>
+    <header class="site-header">
+        <div class="header-brand">
+            <figure class="flag-box">
+                <img src="Flag.jpg" alt="Scotlandflag" class="side-photo">
+                <figcaption class="image-credit">Flag of Scotland via Public Domain</figcaption>                </figure>
+                <div>
+                    <h1>Discover Scotland</h1>
+                    <p class="subtitle">History, Highlands, Heritage, and Living Traditions</p>
+                    </div>
+                </div>
+                    <nav>
             <a href="index.html" class="current">Home</a>
             <a href="culture.html">Culture</a>
             <a href="celebrations.html">Famous Celebrations</a>
-            <a href="highlands.html">Highlands & Isles</a>
+            <a href="highlands.html">Highlands &amp; Isles</a>
             <a href="cities.html">Iconic Cities</a>
             <a href="castles.html">Historic Castles</a>
             <a href="plan-visit.html">Plan a Visit</a>
         </nav>
     </header>
-    <main>
-        <h2>Welcome to Scotland: Land of </h2>
+    <div class="page-wrapper">
+        <main class="main-content">
+            <section class="content-panel">
+                <h2>Year-Round Festivals and Historic Gatherings</h2>
+                <p>Scotland marks the changing of seasons with lively community traditions rooted in Celtic history and national pride. <strong>Hogmanay</strong>, Scotland's world-famous New Year celebration, features torchlight processions, street parties in Edinburgh, and the tradition of "first-footing," where the first visitor to cross a home's threshold after midnight brings symbolic gifts like coal, shortbread, or whisky for good luck (<a href="https://www.scotland.org/events/hogmanay" target="_blank" rel="noopener noreferrer">Scotland.org</a>).</p>
+                <p>Every January 25, Scots around the globe gather for <strong>Burns Night</strong> to honor national poet Robert Burns with poetry recitations, traditional music, and a supper featuring haggis, neeps, and tatties (<a href="https://www.history.co.uk/articles/robert-burns-the-auld-acquaintance-who-will-never-be-forgot?page=1" target="_blank" rel="noopener noreferrer">Historic UK</a>).</p>
+            </section>
+            <section class="highlights-grid" aria-label="Major Scottish Celebrations">
+                <article class="card">
+                    <figure>
+                        <img src="fireworks.jpg" alt="Fireworks over Edinburgh on Hogmanay">
+                        <figcaption class="img-credit">Photo by Robbie Shade</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Hogmanay (Dec 31)</h3>
+                        <p>Multi-day New Year festivities culminating in midnight fireworks and singing "Auld Lang Syne."</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="games.jpg" alt="Tug of war at the Highland Games">
+                        <figcaption class="img-credit">Photo by Jon Gudorf</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Highland Games</h3>
+                        <p>Summer athletic competitions featuring caber tossing, tug-of-war, pipe bands, and Highland dancing.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="fringe.jpg" alt="Street performers during the Edinburgh Festival Fringe">
+                        <figcaption class="img-credit">Photo by the Edinburgh Blog</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Edinburgh Festival Fringe</h3>
+                        <p>Held every August, the Fringe is the world's largest arts festival with thousands of theater and comedy shows.</p>
+                    </div>
+                </article>
+            </section>
+        </main>
 
-    </main>
+        <aside class="sidebar" aria-label="Festival Calendar">
+            <h2>Annual Event Calendar</h2>
+            <figure>
+                <img src="burnsnight.jpg" alt="Traditional Burns Night supper platter">
+                <figcaption class="img-credit">Photo by the Dobre Panstwo Organization</figcaption>
+            </figure>
+            <ul>
+                <li><strong>January 25:</strong> Burns Night</li>
+                <li><strong>May – September:</strong> Highland Games Season</li>
+                <li><strong>August:</strong> Edinburgh Festival Fringe</li>
+                <li><strong>November 30:</strong> St. Andrew's Day</li>
+                <li><strong>December 31:</strong> Hogmanay</li>
+            </ul>
+            <p class="sidebar-source">Source: <a href="https://www.edfringe.com/experience/about-the-fringe" target="_blank" rel="noopener noreferrer">Edinburgh Festival Fringe Society</a></p>
+        </aside>
+    </div>
     <footer>
         <p>&copy; 2026 Arthemae Legaspi</p>
     </footer>

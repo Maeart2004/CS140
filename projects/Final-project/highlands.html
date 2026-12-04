@@ -3,9 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Discover Scotland - Highlands &amp; Isles</title>
+    <link rel="stylesheet" href="project.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="header-brand">
+            <figure class="flag-box">
+                <img src="Flag.jpg" alt="Flag of Scotland" class="side-photo">
+                <figcaption class="image-credit">Image: Flag of Scotland via Public Domain</figcaption>
+            </figure>
+            <div>
+                <h1>Discover Scotland</h1>
+                <p class="subtitle">History, Highlands, Heritage, and Living Traditions</p>
+            </div>
+        </div>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="culture.html">Culture</a>
+            <a href="celebrations.html">Famous Celebrations</a>
+            <a href="highlands.html" class="current">Highlands &amp; Isles</a>
+            <a href="cities.html">Iconic Cities</a>
+            <a href="castles.html">Historic Castles</a>
+            <a href="plan-visit.html">Plan a Visit</a>
+        </nav>
+    </header>
+    <div class="page-wrapper">
+        <main class="main-content">
+            <section class="content-panel">
+                <h2>Mountains, Glens, and Coastal Islands</h2>
+                <p>The Scottish Highlands cover the rugged northern and northwestern regions of Scotland, separated from the Lowlands by the Highland Boundary Fault. Known for dramatic glacial valleys such as Glencoe and peaks including Ben Nevis—the highest mountain in the British Isles at 1,345 meters (4,413 feet)—the region is one of Europe's least densely populated landscapes (<a href="https://www.britannica.com/place/Scotland/Relief" target="_blank" rel="noopener noreferrer">Britannica</a>).</p>
+                <p>Off the western and northern coasts lie nearly 800 islands, grouped mainly into the Inner and Outer Hebrides, Orkney, and Shetland, offering sea cliffs, white-sand beaches, and abundant marine wildlife (<a href="https://en.wikipedia.org/wiki/List_of_islands_of_Scotland" target="_blank" rel="noopener noreferrer">Wikipedia</a>).</p>                
+                <h3>Scenic Tour of the Scottish Highlands</h3>
+                <div class="video-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/iDqjneSUR3s?si=G0vhQcxjay6PkV7J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>                   
+                    </iframe>
+                </div>
+                <p class="img-credit">Embedded Video: Scenic tour of the Scottish Highlands via YouTube</p>
+            </section>
+            <section class="highlights-grid" aria-label="Highland Landmarks">
+                <article class="card">
+                    <figure>
+                        <img src="isles.jpg" alt="Rock formations at the Quiraing on the Isle of Skye">
+                        <figcaption class="img-credit">Photo by Tatiana Gerus</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Isle of Skye</h3>
+                        <p>Connected by bridge to the mainland, Skye features dramatic sea cliffs, waterfalls, and the Cuillin mountains.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="lochness.jpg" alt="Calm waters of Loch Ness surrounded by forested hills">
+                        <figcaption class="img-credit">Photo by Wikimedia</figcaption>
+                    </figure>
+                    <div class="card-text">
+                        <h3>Loch Ness</h3>
+                        <p>Scotland's largest loch by volume, stretching 23 miles along the Great Glen fault line.</p>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <aside class="sidebar" aria-label="Geographic Facts">
+            <h2>Highlands by the Numbers</h2>
+            <figure>
+                <img src="highlandcow.jpg" alt="Shaggy Highland cow grazing in a green field">
+                <figcaption class="img-credit">Photo by Wikimedia</figcaption>
+            </figure>
+            <ul>
+                <li><strong>Highest Peak:</strong> Ben Nevis (1,345 m / 4,413 ft)</li>
+                <li><strong>Largest Loch (Volume):</strong> Loch Ness</li>
+                <li><strong>Largest Loch (Area):</strong> Loch Lomond</li>
+                <li><strong>Total Islands:</strong> Nearly 800</li>
+            </ul>
+            <p class="sidebar-source">
+                Source: <a href="https://en.wikipedia.org/wiki/Ben_Nevis" target="_blank" rel="noopener noreferrer">Wikipedia</a>
+            </p>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 Arthemae Legaspi</p>
+    </footer>
 </body>
 </html>
