@@ -1,15 +1,7 @@
-*, 
-*::before,
-*::after {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-}
-
-html,
-body {
-    max-width: 100%;
-    overflow-x: clip;
 }
 
 body {
@@ -17,6 +9,7 @@ body {
     color: #1c2738;
     background-color: whitesmoke;
     line-height: 1.5;
+    overflow-x: hidden;
 }
 
 img {
@@ -122,6 +115,11 @@ nav a.current {
     align-items: start;
 }
 
+.main-content,
+.sidebar {
+    min-width: 0;
+}
+
 .content-panel,
 .sidebar,
 .card {
@@ -129,6 +127,7 @@ nav a.current {
     border-radius: 8px;
     padding: 1.5rem;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    min-width: 0;
 }
 
 .content-panel h2,
@@ -223,6 +222,7 @@ nav a.current {
     border-radius: 4px;
     font-size: 1rem;
     font-family: inherit;
+    max-width: 100%;
 }
 
 .btn-submit {
@@ -250,6 +250,7 @@ nav a.current {
 }
 
 .table-wrapper {
+    width: 100%;
     overflow-x: auto;
     margin: 1rem 0;
 }
@@ -285,6 +286,13 @@ footer {
     text-align: center;
     padding: 1.25rem;
     margin-top: 2rem;
+}
+
+.ai-disclosure {
+    font-size: 0.85rem;
+    color: #dbeafe;
+    max-width: 800px;
+    margin: 0.5rem auto 0;
 }
 
 @media (max-width: 900px) {
