@@ -1,0 +1,43 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav {
+    background-color: antiquewhite;
+    justify-content: space-evenly;
+    display: flex;
+    text-align: center;
+    padding: 0.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: brown;
+    display: block;
+    text-decoration: none;
+}
+
+div {
+    margin: 0.75rem;
+    padding: 0.75rem;
+}
+
+.box-one {
+    color: aquamarine;
+    background-color: antiquewhite;
+}
+
+.box-two {
+    color: rgb(157, 22, 22);
+    background-color: aquamarine;
+}
+
+.box-three {
+    color: blue;
+    background-color: bisque;
+}
+
+#site-footer {
+    background-color: brown;
+    color: bisque;
+}

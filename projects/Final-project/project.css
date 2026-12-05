@@ -1,7 +1,15 @@
-* {
+*, 
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 body {
@@ -9,7 +17,6 @@ body {
     color: #1c2738;
     background-color: whitesmoke;
     line-height: 1.5;
-    overflow-x: hidden;
 }
 
 img {
